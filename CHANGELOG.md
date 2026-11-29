@@ -5,6 +5,13 @@ What changed in each version of hYYa ai. **→ [Download the latest version](htt
 The months are when each version reached the App Store. The Android app arrived on Google Play in September 2026
 with version 1.1.9; Android updates carry the version number of the iPhone and iPad release they match.
 
+## 2.1.3 — Android, November 2026
+
+- Compare two versions of a drawing in hYYa Cloud's DataLens and see what changed.
+- hYYa Vault now measures curved lines in DXF drawings, on your device.
+
+This release contains general bug fixes and stability improvements.
+
 ## 2.1.2 — iPhone & iPad and Android, November 2026
 
 This release contains general bug fixes and stability improvements.
