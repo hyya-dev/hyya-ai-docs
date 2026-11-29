@@ -58,9 +58,8 @@ Turn any answer into a PDF, Word, Excel, PowerPoint or Markdown file, on either 
 
 Free to download. **hYYa Vault is free forever** and needs no account.
 
-hYYa Cloud has two plans, which differ by how you pay, not by what you get: **Cloud On-Demand** (credit packs,
-nothing renews, and the credits never expire) and **Cloud Ultra** (a monthly subscription). Current prices are
-on [hyya.ai](https://hyya.ai).
+hYYa Cloud runs on **On-Demand** credit packs that you buy when you need them. There is no subscription,
+nothing renews, and the credits never expire. Current prices are on [hyya.ai](https://hyya.ai).
 
 ## Documentation
 

@@ -20,8 +20,8 @@ question.
 ## Is hYYa Vault really offline?
 
 Yes. Chat, DataLens, Studio, Quantity Surveyor, file generation and Digitize all work without Wi-Fi or mobile
-data. Nothing you type, store or open reaches a server until you switch an online feature on — Web Search,
-Connections or your own API key — and the app tells you what will leave before it does.
+data. Nothing you type, store or open reaches a server until you switch an online feature on — Web Search or
+Connections — and the app tells you what will leave before it does.
 
 The app goes online on its own only to download a model you chose, and to fetch the public list of models when
 you tap "Check for new models". On Android, the system's web view and Google's text-recognition library (which
@@ -60,14 +60,15 @@ to train models and never sold. See [hyya.ai/privacy](https://hyya.ai/privacy).
 
 ## How much does it cost?
 
-The app is free, and hYYa Vault is free forever. hYYa Cloud has two plans: **Cloud On-Demand**, credit packs
-that never expire with nothing to renew, and **Cloud Ultra**, a monthly subscription. There is no free hYYa
-Cloud plan and no trial. Current prices are on [hyya.ai](https://hyya.ai).
+The app is free, and hYYa Vault is free forever. hYYa Cloud runs on **On-Demand** credit packs: you buy credits
+when you need them, nothing renews, and the credits never expire. There is no subscription and no trial.
+Current prices are on [hyya.ai](https://hyya.ai).
 
-## How do I cancel Cloud Ultra?
+## How do I cancel a subscription I bought earlier?
 
-Where you bought it: in your App Store or Google Play subscriptions, or on [hyya.ai](https://hyya.ai) if you
-subscribed on the web. Cloud On-Demand has nothing to cancel.
+hYYa Cloud no longer sells a subscription. If you still have one from before, cancel it where you bought it: in
+your App Store or Google Play subscriptions, or on [hyya.ai](https://hyya.ai) if you subscribed on the web.
+On-Demand credits have nothing to cancel.
 
 ## I found a bug. Where do I report it?
 
